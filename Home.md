@@ -7,14 +7,14 @@ Este espaço centraliza toda a documentação necessária para entendimento, des
 Descrever brevemente a finalidade do projeto.
 
 ## 📄 Estrutura da Wiki
+
+
+- [[História da Linguagem]]
+- [[Versões da Linguagem]]
+
+
 - [[Sobre o Projeto]]
-- [[Requisitos]]
-- [[Arquitetura]]
-- [[Instalação e Ambiente]]
-- [[Manual de Uso]]
-- [[Desenvolvimento]]
-- [[Testes]]
-- [[Referências]]
+
 
 ---
 Sinta-se à vontade para contribuir com melhorias na documentação!
