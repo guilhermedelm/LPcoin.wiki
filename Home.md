@@ -13,6 +13,7 @@ Descrever brevemente a finalidade do projeto, assim como, sua contextualização
 - [[Versões da Linguagem]]
 - [[Premissas]]
 - [[Usuários]]
+- [[Critérios de Avaliação da Linguagem]]
 
 
 - [[Sobre o Projeto]]
