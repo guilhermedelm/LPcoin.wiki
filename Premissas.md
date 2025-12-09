@@ -1,15 +1,15 @@
 # Segurança sem custo
 Rust foi criada com o objetivo de ser uma linguagem de baixo nível tão eficiente quanto C/C++, porém, sendo segura ao mesmo tempo, acabando com vulnerabilidades que C/C++ possuem sem afetar a eficiência da linguagem. Com isso, foi possível, sem perder velocidade, acabar com problemas como:
 
-uso de memória inválida
+* uso de memória inválida
 
-ponteiros nulos
+* ponteiros nulos
 
-data races
+* data races
 
-double free
+* double free
 
-buffer overflow
+* buffer overflow
 
 
 # Ownership
