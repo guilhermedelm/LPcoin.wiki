@@ -12,18 +12,18 @@ Desde 2016, Rust aparece consistentemente como a linguagem mais amada na pesquis
 
 Hoje, Rust é amplamente reconhecido como uma das linguagens mais seguras e eficientes para desenvolvimento de sistemas, sendo usada em áreas como:
 
-> * sistemas operacionais,
+* sistemas operacionais,
 
-> * navegadores,
+* navegadores,
 
-> * drivers e kernels,
+* drivers e kernels,
 
-> * criptografia,
+* criptografia,
 
-> * blockchain,
+* blockchain,
 
-> * jogos e engines,
+* jogos e engines,
 
-> * aplicações em nuvem e WebAssembly.
+* aplicações em nuvem e WebAssembly.
 
 Com uma comunidade vibrante e um roadmap estável, Rust continua evoluindo para se consolidar como uma alternativa segura e moderna às linguagens tradicionais de baixo nível.
