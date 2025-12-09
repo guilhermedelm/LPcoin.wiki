@@ -12,6 +12,7 @@ Descrever brevemente a finalidade do projeto.
 - [[História da Linguagem]]
 - [[Versões da Linguagem]]
 - [[Premissas]]
+- [[Usuários]]
 
 
 - [[Sobre o Projeto]]
