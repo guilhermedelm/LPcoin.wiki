@@ -35,3 +35,10 @@ A interface desenvolvida para o projeto LPCOIN foi construída inteiramente em m
 
 
 O repositório “LPcoin / blockchain” representa a implementação de uma blockchain própria, escrita como parte do projeto. O módulo contém os artefatos necessários à construção de uma cadeia de blocos, com a lógica de registro de transações/blocos — funcionando como o núcleo da criptomoeda LPcoin. Trata-se de um experimento de aprendizado, com código aberto, que permite explorar profundamente os conceitos de criptomoeda: bloco, encadeamento, possível consenso e estrutura de dados associada. Apesar de sua interface pública estar em estágio inicial e sem documentação extensa, o projeto demonstra a viabilidade técnica de uma solução blockchain personalizada e serve como base para expansão, estudo e contribuição, reforçando o caráter educativo e experimental do trabalho.
+
+
+# Como rodar
+
+Para testar o projeto certifique-se de ter Rust instalado em sua máquina, caso o tenha, clowne o repsitório e rode com ** cargo run ** dentro do cd blockchain.
+
+Com o projeto rodando basta seguir as instruções no prompt de comando  no bash em que o projeto está rodando
