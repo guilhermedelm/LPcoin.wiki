@@ -1,10 +1,10 @@
-# 🧠 Nome do Projeto
+# 🧠 LPcoin
 
-Bem-vindo à wiki do **Nome do Projeto**!  
+Bem-vindo à wiki do **LPcoin**!  
 Este espaço centraliza toda a documentação necessária para entendimento, desenvolvimento, instalação e uso do sistema.
 
 ## 📌 Objetivo
-Descrever brevemente a finalidade do projeto.
+Descrever brevemente a finalidade do projeto, assim como, sua contextualização com a linguagem de programação Rust
 
 ## 📄 Estrutura da Wiki
 
