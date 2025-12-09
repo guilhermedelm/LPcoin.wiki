@@ -1,119 +1,75 @@
-# Critérios de Avaliação da Linguagem
-
 # Legibilidade
 Rust foi criado com a ideia de que o código deve ser claro, previsível e fácil de entender. Mesmo sendo uma linguagem moderna e poderosa, ela faz um esforço consciente para evitar ambiguidade e deixar explícito o que acontece na memória e no fluxo de execução.
 
 ## Simplicidade Global
-Rust tem alguns conceitos principais — como ownership, borrowing, lifetimes, pattern matching, traits e enums — e a maior parte do código gira em torno deles.  
-Por serem poucos e bem integrados, você não encontra “mil maneiras diferentes” de fazer a mesma coisa, o que facilita entender o que está acontecendo.
+A linguagem gira em torno de alguns conceitos centrais — ownership, borrowing, lifetimes, traits, enums e pattern matching. Como esses mecanismos são bem integrados, não existem muitas formas diferentes de resolver o mesmo problema, o que facilita entender o código.
 
 ## Ortogonalidade
-
-Em Rust, os recursos da linguagem funcionam muito bem juntos, sem precisar de regras especiais ou “atalhos” diferentes.  
-
-Por exemplo:
-
-- **Traits** podem ser usados diretamente com **generics**, sem sintaxes extras.
-- **Enums** funcionam perfeitamente com o **match**, que já foi criado exatamente para lidar com esse tipo de dado.
-- **Iterators** combinam naturalmente com **closures**, deixando operações como mapear e filtrar dados muito mais claras.
+Em Rust, os recursos da linguagem funcionam muito bem juntos, sem precisar de regras especiais ou “atalhos” diferentes. 
+Por exemplo: 
+- **Traits** podem ser usados diretamente com **generics**, sem sintaxes extras. 
+- **Enums** funcionam perfeitamente com o **match**, que já foi criado exatamente para lidar com esse tipo de dado. 
+- **Iterators** combinam naturalmente com **closures**, deixando operações como mapear e filtrar dados muito mais claras. 
 
 Essa integração entre os recursos torna o comportamento do código mais previsível e facilita tanto a escrita quanto a leitura.
 
-## Tipos e Estruturas de Dados Adequados
-Rust incentiva que você represente estados de forma clara.  
-Tipos como `Option`, `Result`, enums com variantes descritivas e structs bem definidas ajudam a mostrar a intenção do código, evitando adivinhações sobre o que pode ou não acontecer.
+## Tipos e Estruturas de Dados
+Rust incentiva representar estados de maneira clara. Tipos como `Option`, `Result`, enums com variantes descritivas e structs bem definidas ajudam a evitar valores inválidos e tornam a intenção do código mais evidente.
 
-## Aspectos de Sintaxe
-A sintaxe de Rust lembra linguagens de sistemas como C, mas é mais organizada e segura.  
-Delimitadores claros, palavras-chave específicas e uma inferência de tipos que funciona sem esconder decisões perigosas tornam a leitura do código mais tranquila.
-
-## Uso de Pattern Matching
-O pattern matching é um dos maiores responsáveis pela clareza em Rust. Ele faz possível a representação diferentes caminhos e casos de forma compacta e intuitiva, sem longas cadeias de condicionais.
+## Sintaxe e Pattern Matching
+A sintaxe de Rust lembra linguagens de sistemas como C, mas é mais organizada e segura. Delimitadores claros, palavras-chave específicas e uma inferência de tipos confiável tornam a leitura mais agradável.  
+O pattern matching também contribui para a clareza, permitindo expressar diferentes caminhos de execução de forma compacta e intuitiva.
 
 ---
 
 # Capacidade de Escrita
-Rust também facilita a escrita de programas corretos. Apesar da curva inicial ser um pouco maior, a linguagem recompensa esse esforço com um código mais limpo e sem surpresas desagradáveis.
+Rust facilita a escrita de programas corretos. Apesar de exigir um pouco mais de atenção no início, a linguagem recompensa esse esforço com um código mais limpo, seguro e consistente.
 
-## Simplicidade e Ortogonalidade
-Mesmo com conceitos avançados, Rust evita excesso de recursos.  
-As regras do borrow checker podem parecer rígidas no começo, mas elas mantêm a coerência do código e forçam boas práticas automaticamente.
+## Estrutura e Consistência
+O borrow checker mantém regras claras para o uso de referências e evita acessos inseguros, ajudando o desenvolvedor a seguir boas práticas naturalmente.
 
-## Suporte para Abstração
-Rust oferece várias formas de criar boas abstrações:
-
-* **Abstração de processo:** funções, closures e o sistema de iterators.
-* **Abstração de dados:** structs, enums, traits e generics.
-
+## Abstrações
+Rust oferece boas formas de criar abstrações para processos (funções, closures e iterators) e para dados (structs, enums, traits e generics). Essas abstrações geralmente não têm custo adicional na execução, permitindo escrever código expressivo sem perder desempenho.
 
 ## Expressividade
-A linguagem permite que você expresse a intenção do código de forma clara:
-
-* pattern matching para lidar com casos complexos,
-* closures e iterators para manipular coleções,
-* traits e generics para criar componentes reutilizáveis,
-* Result e Option para lidar com erros de forma explícita.
-
-Isso torna a escrita mais fluida, sem exigir código longo ou repetitivo.
-
-## Sintaxe e Restrições
-Rust evita armadilhas: nada de conversões implícitas perigosas ou sobrecargas inesperadas.  
-Isso significa que, quando o código compila, ele já está muito perto do comportamento esperado.
+A linguagem permite expressar intenções de maneira clara usando pattern matching, iterators, closures, traits, generics e os tipos `Result` e `Option`.  
+Como Rust evita conversões implícitas perigosas e sobrecargas confusas, quando o código compila, ele tende a estar muito próximo do comportamento correto.
 
 ---
 
 # Confiabilidade
-Rust ganhou seu espaço no mercado principalmente por ser extremamente confiável. A linguagem protege o desenvolvedor de erros clássicos, especialmente em sistemas onde falhas podem ser críticas.
+Rust ganhou destaque por oferecer alta confiabilidade em sistemas onde falhas podem ser críticas.
 
-## Verificação de Tipos
-Rust analisa rigorosamente o código em tempo de compilação.  
-Isso evita que problemas de tipo apareçam apenas quando o programa já está rodando, aumentando muito a segurança.
-
-## Tratamento de Erros
-Não existem exceções silenciosas.  
-Erros são representados explicitamente por meio de `Result` e `Option`, e isso obriga o desenvolvedor a lidar com eles conscientemente, reduzindo comportamentos inesperados.
-
-## Prevenção de Aliasing Inseguro
-O borrow checker impede que duas partes do código modifiquem o mesmo valor ao mesmo tempo de forma insegura.  
-Isso elimina uma série de bugs difíceis de rastrear em outras linguagens.
+## Sistema de Tipos e Erros
+Com tipagem estática e rigorosa, muitos erros são detectados ainda na compilação.  
+O tratamento de erros é explícito com `Result` e `Option`, evitando exceções silenciosas e garantindo que cenários inesperados sejam considerados.
 
 ## Segurança de Memória
-Rust bloqueia, por padrão, erros que antes eram comuns:
+O borrow checker impede acessos mutáveis e compartilhados ao mesmo tempo, evitando erros difíceis de rastrear.  
+Rust também previne, por padrão:
 
-* ponteiros nulos ou inválidos,
-* uso de memória depois de liberada,
-* estouros de buffer,
-* condições de corrida em código seguro.
+- ponteiros nulos ou inválidos,
+- uso de memória após liberação,
+- estouros de buffer,
+- data races em código seguro.
 
 Além de não depender de um garbage collector.
-
-## Legibilidade + Capacidade de Escrita
-Como Rust exige clareza no uso da memória e no tratamento de erros, programas escritos na linguagem tendem naturalmente a ser mais corretos e mais fáceis de manter.
 
 ---
 
 # Custo
-Rust tem custos e benefícios que influenciam sua adoção, especialmente em relação ao tempo de aprendizagem e ao processo de compilação.
+Rust apresenta custos e benefícios relacionados à aprendizagem, escrita, compilação e execução.
 
-## Custo de Treinamento
-A curva de aprendizado é maior por exigir que o programador entenda ownership, borrowing e lifetimes.  
-Por outro lado, a documentação oficial é muito boa e ferramentas como Rustlings ajudam bastante no processo.
+## Treinamento
+A curva de aprendizado é maior por envolver ownership, borrowing e lifetimes. Porém, a documentação oficial e ferramentas como Rustlings ajudam bastante nesse processo.
 
-## Custo para Escrever Programas
-Escrever código em Rust pode levar mais tempo no início, mas:
+## Escrita e Manutenção
+Escrever código pode levar mais tempo no início, mas:
 
-* reduz erros sérios,
-* diminui retrabalho,
-* cria bases de código mais estáveis.
+- reduz erros sérios,
+- diminui retrabalho,
+- traz mais estabilidade para projetos grandes.
 
-## Compilação
-A compilação costuma ser mais lenta do que em linguagens como C, porque Rust faz análises profundas e usa otimizações avançadas do LLVM (Low-Level Virtual Machine).
-
-## Execução
-O programa resultante é extremamente rápido e eficiente, muitas vezes comparável ao desempenho de C/C++.  
-Rust não usa garbage collector, o que garante mais controle e menos pausas inesperadas.
-
-## Manutenção
-Por evitar bugs graves desde o começo, Rust reduz muito o custo de manutenção.  
-O código tende a ser mais organizado, seguro e previsível, o que facilita evoluir o projeto com o tempo.
-
+## Compilação e Execução
+A compilação tende a ser mais lenta devido às verificações e otimizações do LLVM.  
+Por outro lado, a execução é extremamente eficiente, muitas vezes comparável a C/C++, sem pausas de garbage collector.
