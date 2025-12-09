@@ -52,11 +52,11 @@ Focaram em correções do compilador, melhoria do mecanismo de const fn e expans
 
 # Rust 1.49 – 1.51 (2021)
 
-# Rust 1.49 adicionou suporte completo a ARM64 no Windows.
+ Rust 1.49 adicionou suporte completo a ARM64 no Windows.
 
-# Rust 1.50 trouxe novos limites para const generics.
+ Rust 1.50 trouxe novos limites para const generics.
 
-# Rust 1.51 introduziu o MVP de Const Generics, permitindo tipos parametrizados com constantes numéricas.
+ Rust 1.51 introduziu o MVP de Const Generics, permitindo tipos parametrizados com constantes numéricas.
 
 # Rust 1.56 (2021) — Edição 2021
 
