@@ -8,23 +8,23 @@ Diante disso, resolvemos prosseguir com a temática de blockchain já que se tra
 
 Para o desenvolvimento do projeto escolhemos as bibliotecas
 
-** secp256k1 ** : Biblioteca de encriptação, utilizamos nos processos geração de assinaturas digitais
+**secp256k1** : Biblioteca de encriptação, utilizamos nos processos geração de assinaturas digitais
 
-** chrono ** : Biblioteca para cálculo de timestamp, utilizamos na parte de cálculo de timestamp dos blocos
+**chrono** : Biblioteca para cálculo de timestamp, utilizamos na parte de cálculo de timestamp dos blocos
 
-** serde e serde_json ** , biblioteca de serialização, utilizado para análise serial da blockchain e integração
+**serde e serde_json** , biblioteca de serialização, utilizado para análise serial da blockchain e integração
 
-** sha2 ** : biblioteca de cálculo de hash, utilizamos para cálculo de hash dos blocos
+**sha2** : biblioteca de cálculo de hash, utilizamos para cálculo de hash dos blocos
 
-** rand ** : biblioteca de cálculo de aleatórios, utilizado para geração de números aleatórios
+**rand** : biblioteca de cálculo de aleatórios, utilizado para geração de números aleatórios
 
-** hex ** : biblioteca de cálculo de hexadecimais, utilizamos para trabalhar com números hecxadecimais dentro do bloco e para cálculo de hash
+**hex** : biblioteca de cálculo de hexadecimais, utilizamos para trabalhar com números hecxadecimais dentro do bloco e para cálculo de hash
 
-** bincode **:  biblioteca para serialização e desserialização binária de dados em Rust, utilizamos para serializar dados em binário
+**bincode**:  biblioteca para serialização e desserialização binária de dados em Rust, utilizamos para serializar dados em binário
 
-** ripmed **: biblioteca de hash, utilizamos para cálculo de hash
+**ripmed**: biblioteca de hash, utilizamos para cálculo de hash
 
-** base58 **: biblioteca de codificação dados binários em formato Base58, utilizamos para certos cálculos da blockchain que precisam estar em base 58
+**base58**: biblioteca de codificação dados binários em formato Base58, utilizamos para certos cálculos da blockchain que precisam estar em base 58
 
 
 # Interface de usuário
@@ -39,6 +39,6 @@ O repositório “LPcoin / blockchain” representa a implementação de uma blo
 
 # Como rodar
 
-Para testar o projeto certifique-se de ter Rust instalado em sua máquina, caso o tenha, clowne o repsitório e rode com ** cargo run ** dentro do cd blockchain.
+Para testar o projeto certifique-se de ter Rust instalado em sua máquina, caso o tenha, clowne o repsitório e rode com **cargo run** dentro do cd blockchain.
 
 Com o projeto rodando basta seguir as instruções no prompt de comando  no bash em que o projeto está rodando
