@@ -16,9 +16,6 @@ Descrever brevemente a finalidade do projeto, assim como, sua contextualização
 - [[Critérios de Avaliação da Linguagem]]
 
 
-#Vídeo explicativo
-
-https://youtu.be/Egh3nEhy3fQ
 - [[Sobre o Projeto]]
 
 - [Vídeo de Apresentação](https://www.youtube.com/watch?v=Egh3nEhy3fQ)
