@@ -18,6 +18,8 @@ Descrever brevemente a finalidade do projeto, assim como, sua contextualização
 
 - [[Sobre o Projeto]]
 
+- [Vídeo de Apresentação](https://www.youtube.com/watch?v=Egh3nEhy3fQ)
+
 
 ---
 Sinta-se à vontade para contribuir com melhorias na documentação!
